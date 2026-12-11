@@ -1,5 +1,7 @@
+import { WorldView } from "./components/WorldView";
+
 function App() {
-  return <p>준비 중</p>;
+  return <WorldView />;
 }
 
 export default App;
