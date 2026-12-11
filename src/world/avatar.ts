@@ -9,7 +9,7 @@ export function createAvatar(): THREE.Group {
     new THREE.CapsuleGeometry(0.3, 0.6, 4, 12),
     material,
   );
-  body.position.y = 0.8;
+  body.position.y = 0.6;
   avatar.add(body);
 
   // 머리 구형
